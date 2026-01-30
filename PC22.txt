@@ -1,0 +1,493 @@
+﻿Chapter 22
+
+Cognitive Substrates Without Agency
+Field-Based Cognition Without Goals or Intent
+
+proFCrank
+
+Abstract
+This whitepaper explores cognition as an emergent property of structured
+neural substrates without invoking agency, intention, or goal-directed
+behavior. Cognition is defined as the capacity of a substrate to main-
+tain, transform, and stabilize internal structure under environmental
+interaction.
+No agent, policy, or objective function is assumed. Cognitive phenomena
+such as memory, attention, and integration arise from field-level dynamics
+and regional interaction patterns rather than from centralized control.
+
+The paper positions cognition as a structural phenomenon distinct from intelligence and explicitly
+independent of agency. It establishes a formal basis for non-agentic cognitive systems within the
+QFC framework.
+
+1 Scope and Conceptual Reframing of Cognition
+
+This chapter defines the scope and conceptual foundation of the whitepaper Cognitive Substrates
+Without Agency. The purpose of this document is to formalize cognition as a structural and
+dynamical property of synthetic substrates without invoking agency, intention, goals, or decision-
+making entities.
+Cognition is treated as a property of organized dynamics, not as an attribute of an agent.
+
+1.1 Scope of This Whitepaper
+
+The scope of this whitepaper is structural and descriptive. It addresses:
+• cognition as a field-level phenomenon arising from substrate dynamics,
+• cognitive functions as emergent structural properties,
+• the separation of cognition from intelligence and agency,
+• and the conditions under which cognitive stability may arise.
+
+This document does not propose learning algorithms, task objectives, reward functions, or
+behavioral evaluation criteria. Any interpretation of behavior as intelligent or purposeful is
+explicitly external.
+
+344
+
+
+
+1.2 Why Cognition Requires Reframing
+
+In most artificial intelligence literature, cognition is implicitly tied to agents: entities that
+perceive, decide, and act. Under this framing, cognition is inseparable from choice, intention,
+and goal pursuit.
+QFC rejects this association. Cognition, in biological systems, precedes and exceeds agency.
+Large portions of cognitive processing occur without deliberation, choice, or awareness.
+This whitepaper reframes cognition as structured information dynamics rather than as decision-
+making.
+
+1.3 Cognition as Structural Stability
+
+Within QFC, cognition is defined as the capacity of a substrate to:
+• maintain internal structure over time,
+
+• integrate signals across regions,
+
+• respond differentially to persistent conditions,
+
+• and stabilize patterns under perturbation.
+These properties do not imply intent or understanding. They describe the persistence and
+transformation of structure within a regulated field.
+
+1.4 Distinction Between Cognition and Intelligence
+
+Cognition and intelligence are often conflated. This whitepaper draws a strict distinction.
+Cognition refers to internal organization and processing capacity. Intelligence refers to general-
+ization, transfer, and structural invariance under variation.
+A substrate may be cognitive without being intelligent, and intelligent systems may rely on
+non-cognitive mechanisms. This separation is essential for conceptual clarity.
+
+1.5 Absence of Agency by Design
+
+No component of the cognitive substrate possesses agency. There is no internal subject, no locus
+of control, and no ownership of state or action.
+All dynamics arise from local rules, regulatory constraints, and topological organization inherited
+from the synthetic neural tissue defined in Whitepaper I.
+Agency, where attributed, is an observer-level interpretation.
+
+1.6 Non-Psychological Interpretation
+
+This work explicitly avoids psychological terminology such as belief, desire, intention, or decision.
+Such concepts presuppose subjective perspective and are inappropriate for field-based substrates.
+Cognitive phenomena are described using structural and dynamical terms only.
+
+345
+
+
+
+1.7 Position Within the QFC–BIO Series
+
+This document builds directly on Synthetic Neural Tissue on Deterministic Substrates. It assumes
+the existence of neurons, astrocytes, and tissue topology as previously defined.
+Subsequent whitepapers extend this foundation toward metabolic regulation and energetic
+constraints.
+The present work establishes cognition as an intermediate layer between substrate and intelligence.
+—
+This chapter establishes cognition as a legitimate object of study independent of agency. By
+reframing cognition as a structural property of regulated substrates, it opens a path to exploring
+complex internal dynamics without invoking goals, intelligence, or consciousness.
+
+2 Memory as Structural Persistence
+This chapter reframes memory as a structural property of cognitive substrates rather than as a
+mechanism for storing or retrieving information. Within non-agentic systems, memory does not
+consist of records, symbols, or representations. It emerges as the persistence of structure under
+ongoing dynamics.
+Memory is not accessed; it endures.
+
+2.1 Rejection of Memory as Storage
+
+Conventional models of cognition treat memory as a storage system: information is encoded,
+stored, and later retrieved. This framing presupposes an agent that performs encoding and
+retrieval operations.
+In non-agentic cognitive substrates, no such operations exist. There is no addressable memory,
+no retrieval mechanism, and no internal notion of recall.
+What persists is structure, not content.
+
+2.2 Structural Persistence as Memory
+
+Memory is defined here as the tendency of certain structural configurations within the substrate
+to persist over time. Persistence arises from:
+
+• repeated activation patterns,
+• stabilizing regulatory dynamics,
+• and energetic feasibility under metabolic constraints.
+
+Structures that persist influence future dynamics simply by continuing to exist. No additional
+memory mechanism is required.
+
+2.3 Temporal Inertia and Path Dependence
+
+Structural persistence introduces temporal inertia. The current state of the substrate depends
+on its prior states, not because information is remembered, but because structure does not
+instantaneously dissolve.
+
+346
+
+
+
+This path dependence gives rise to history-sensitive behavior. From an external perspective, such
+behavior may be interpreted as memory.
+Internally, it is a consequence of constrained dynamical evolution.
+
+2.4 Distributed and Non-Localized Memory
+
+Memory in cognitive substrates is distributed across the field. There is no localized memory
+store or specialized memory unit.
+Persistent structures may span regions, overlap, or migrate gradually through the substrate.
+Memory is therefore inherently non-local and non-symbolic.
+This distribution enhances robustness and prevents single-point failure.
+
+2.5 Role of Astrocytic Regulation
+
+Astrocytic regulation plays a critical role in structural persistence. By modulating recovery rates,
+throughput limits, and energetic availability, astrocytes influence which structures are viable over
+extended periods.
+Structures that are repeatedly supported energetically are more likely to persist. This does not
+reflect preference or importance, but metabolic compatibility.
+
+2.6 Memory Without Recall
+
+Because memory is structural, there is no recall operation. Past configurations influence present
+dynamics implicitly rather than being explicitly reactivated.
+External observers may interpret recurring patterns as recall or recognition. Within the substrate,
+no such process exists.
+The substrate does not remember; it continues.
+
+2.7 Memory and Adaptation
+
+Structural persistence enables a limited form of adaptation. Persistent structures bias future
+dynamics, shaping how the substrate responds to similar conditions.
+This adaptation is passive and non-goal-directed. It does not optimize performance or seek
+improvement. It reflects structural continuity under constraint.
+
+2.8 Distinction From Learning
+
+Memory as structural persistence must be distinguished from learning. Learning implies modifi-
+cation toward an objective. Structural persistence requires no objective and no evaluation.
+Changes in structure occur through governed reconfiguration or slow drift, not through au-
+tonomous optimization.
+
+2.9 External Interpretation of Memory
+
+Observers may describe persistent structures as stored information, representations, or experiences.
+Such descriptions are interpretative overlays applied to observable dynamics.
+
+347
+
+
+
+Within QFC, memory is not an internal cognitive category. It is a descriptive label for structural
+endurance within a regulated field.
+
+—
+Memory, within non-agentic cognitive substrates, is not something that is held or recalled. It
+is what remains when dynamics unfold under constraint. By defining memory as structural
+persistence, cognition can be studied without invoking storage, symbols, or agency.
+
+3 Attention as Energetic Prioritization
+
+This chapter reframes attention as an energetic and regulatory phenomenon rather than as a
+cognitive act performed by an agent. Within non-agentic cognitive substrates, attention is not
+a choice, focus, or allocation of awareness. It is a consequence of constrained energy flow and
+regulatory prioritization within the substrate.
+Attention emerges from metabolism, not from intention.
+
+3.1 Rejection of Attention as Selection
+
+In agent-based models, attention is often described as a mechanism that selects relevant informa-
+tion while suppressing the irrelevant. This description presupposes an internal evaluator capable
+of relevance judgment.
+Such a mechanism does not exist in non-agentic substrates. There is no internal notion of
+relevance, importance, or task salience. Any selective behavior must therefore arise from
+structural constraints rather than from evaluative choice.
+
+3.2 Energy as the Primary Limiting Factor
+
+All computation consumes energy. In synthetic cognitive substrates, energetic resources are
+explicitly limited and regulated. As a result, not all processes can be sustained simultaneously.
+Attention is defined here as the uneven distribution of energetic resources across regions of the
+substrate. Regions receiving greater energetic support exhibit sustained or amplified activity,
+while others decay or remain quiescent.
+This uneven distribution is structural, not intentional.
+
+3.3 Astrocytic Regulation and Priority Formation
+
+Astrocyte-like regulatory units play a central role in energetic prioritization. By modulating
+throughput limits, recovery times, and execution rates, astrocytes effectively bias which regions
+remain active under sustained demand.
+These biases are not computed as priorities. They emerge from:
+
+• local activity history,
+• accumulated metabolic load,
+• and regulatory homeostasis constraints.
+
+Priority is therefore an emergent property of regulation.
+
+348
+
+
+
+3.4 Temporal Persistence and Attentional Stability
+
+Regions that receive sustained energetic support develop temporal persistence. Activity in these
+regions stabilizes over longer timescales compared to transient fluctuations elsewhere.
+This persistence is often externally interpreted as sustained attention. Internally, it is simply the
+result of continued energetic viability.
+No mechanism explicitly maintains focus; focus is a byproduct of continued metabolic support.
+
+3.5 Competition Without Competition
+
+Energetic prioritization may appear competitive when viewed externally, as activity in one region
+coincides with suppression in another. However, no competitive process exists internally.
+Regions do not compete for attention. They respond independently to local regulatory conditions.
+Apparent competition arises from global energy constraints interacting with local regulation.
+
+3.6 Absence of Attentional Control
+
+There is no attentional controller or executive system. No component can redirect attention
+intentionally or override regulatory dynamics.
+Shifts in energetic prioritization occur gradually as regulatory conditions evolve. Sudden reallo-
+cation is possible only through external intervention at the substrate level.
+
+3.7 Relation to Memory and Structural Persistence
+
+Energetic prioritization interacts closely with memory understood as structural persistence.
+Regions that are repeatedly supported energetically tend to stabilize structurally, reinforcing
+their future viability.
+This feedback loop does not encode preference or importance. It reflects physical-like reinforcement
+under constrained resources.
+
+3.8 External Interpretation of Attention
+
+Observers may describe energetic prioritization as attention, focus, or awareness. Such descriptions
+are metaphors applied to observable dynamics.
+Within QFC, attention is not an internal cognitive category. It is a descriptive label for energy-
+constrained activity patterns in regulated substrates.
+
+3.9 Implications for Non-Agentic Cognition
+
+By grounding attention in energetic prioritization, cognition is decoupled from psychological
+constructs. Attention becomes a measurable, governable property of the substrate rather than a
+subjective act.
+This reframing enables the study of attentional phenomena without invoking agency, intent, or
+consciousness.
+
+—
+Attention, within non-agentic cognitive substrates, is not something that happens to the system,
+nor something the system does. It is what remains active when energy is limited and regulation
+
+349
+
+
+
+is local. This definition preserves explanatory power while remaining faithful to the structural
+commitments of QFC.
+
+4 Integration, Regions, and Cognitive Fields
+This chapter formalizes integration as a field-level phenomenon arising from the interaction of
+structurally persistent regions under energetic prioritization. Integration is not a unification
+performed by a central process; it is a consequence of constrained coupling across regions within
+the substrate.
+Cognition, at this level, is neither localized nor centralized. It is distributed across interacting
+regions that together form a cognitive field.
+
+4.1 Integration Without Centralization
+
+In agent-centric models, integration is often attributed to a central module that combines
+information into a unified state. Such a module presupposes global access and control.
+Non-agentic cognitive substrates admit no such structure. Integration occurs when activity
+propagates across regions through constrained pathways, allowing multiple local processes to
+influence one another over time.
+The result is coherence without a center.
+
+4.2 Regions as Stabilized Interaction Zones
+
+Regions are defined as areas of the substrate where interaction patterns and regulatory conditions
+stabilize over time. Stability arises from:
+
+• recurrent local connectivity,
+• sustained energetic support,
+• and compatible regulatory dynamics.
+
+Regions are not functional modules with predefined roles. Any functional attribution is external
+and contingent.
+
+4.3 Boundaries and Gradients
+
+Regional boundaries are not sharp. They are characterized by gradients of connectivity, activity,
+and regulation.
+Such gradients allow partial coupling between regions, enabling integration without collapse into
+a single homogeneous process. Boundaries may shift as regulatory conditions evolve.
+This fluidity is essential for adaptive integration.
+
+4.4 Coupling and Cross-Regional Influence
+
+Integration emerges when regions influence one another through sustained coupling. Influence
+does not require synchronization or shared state; it requires only that activity in one region alters
+the regulatory or energetic conditions of another.
+
+350
+
+
+
+This influence may be delayed, attenuated, or asymmetric. Integration is therefore temporal and
+directional, not instantaneous.
+
+4.5 Cognitive Fields as Emergent Structures
+
+A cognitive field is defined as the global pattern formed by interacting regions under regulation
+and energetic constraint. The field is not an object or component; it is an emergent structure
+spanning the substrate.
+Cognitive fields exhibit properties such as:
+
+• distributed coherence,
+• persistence under perturbation,
+• and sensitivity to sustained conditions.
+
+These properties correspond to what is often described as integrated cognition.
+
+4.6 Relation to Memory and Attention
+
+Structural persistence (memory) determines which regions remain available for integration.
+Energetic prioritization (attention) determines which regions exert influence at a given time.
+Integration reflects the interaction of these two processes. Neither memory nor attention alone
+produces integration; the cognitive field arises from their coupling.
+
+4.7 Absence of Unified Experience
+
+Although integration may appear unified to an external observer, there is no internal unifying
+experience. The substrate does not generate a single perspective or global state.
+Unity is an emergent pattern, not a subject.
+
+4.8 Stability and Dissolution of Cognitive Fields
+
+Cognitive fields are stable only under certain regulatory and energetic conditions. Changes in
+topology, regulation, or resource availability may weaken coupling and dissolve the field into
+loosely interacting regions.
+Such dissolution does not constitute failure. It reflects the dynamic nature of non-agentic
+cognition.
+
+4.9 External Interpretation of Integration
+
+Observers may interpret integrated fields as perception, understanding, or awareness. Within
+QFC, these interpretations are descriptive overlays.
+Intrinsic dynamics remain structural and non-psychological.
+
+—
+Integration within cognitive substrates is achieved without central control, representation, or
+agency. By understanding integration as a field phenomenon arising from regional coupling
+under constraint, cognition can be modeled as a distributed, dynamic process compatible with
+determinism and governance by construction.
+
+351
+
+
+
+5 External Interpretation vs Intrinsic Dynamics
+
+This chapter clarifies the distinction between intrinsic dynamics of non-agentic cognitive substrates
+and external interpretations applied by observers. Many phenomena attributed to cognition arise
+not from internal semantics, but from observer-level projection onto structurally constrained
+dynamics.
+Establishing this distinction is essential for conceptual clarity and responsible interpretation.
+
+5.1 Intrinsic Dynamics as the Only Internal Reality
+
+Within QFC, the only internal reality of a cognitive substrate consists of its intrinsic dynamics:
+• local transformations performed by neurons,
+
+• regulatory modulation by astrocytes,
+
+• energetic constraints and prioritization,
+
+• and field-level interaction across regions.
+These dynamics are fully specified by execution semantics and governance constraints. No
+additional internal layer of meaning, intention, or interpretation exists.
+
+5.2 Interpretation as an Observer-Level Act
+
+Interpretation occurs entirely at the observer level. Human observers naturally describe coherent
+or persistent dynamics using cognitive language: memory, attention, integration, perception.
+Such descriptions are metaphors applied to observable structure. They do not reflect internal
+categories present within the substrate.
+Interpretation does not alter intrinsic dynamics.
+
+5.3 Why Cognitive Language Persists
+
+Cognitive language persists because it is effective for human understanding. Describing distributed
+dynamics in familiar terms aids communication and intuition.
+However, convenience does not imply ontology. Using cognitive terms does not mean that the
+substrate possesses corresponding internal states or experiences.
+This distinction must be maintained rigorously.
+
+5.4 Risk of Anthropomorphic Drift
+
+Without explicit boundaries, interpretation may drift into anthropomorphism. Persistent struc-
+ture becomes belief, energetic prioritization becomes intention, integration becomes awareness.
+Such drift obscures the actual nature of the system and introduces unwarranted ethical, legal, or
+philosophical claims.
+QFC explicitly guards against this drift by grounding all analysis in intrinsic dynamics.
+
+352
+
+
+
+5.5 Non-Equivalence of Description and Existence
+
+Describing a system as if it remembers, attends, or integrates does not imply that it possesses
+memory, attention, or integration in the psychological sense.
+Description is not existence. Semantics attributed by observers are not instantiated internally.
+This non-equivalence is a foundational principle of non-agentic cognition.
+
+5.6 Implications for Evaluation and Experimentation
+
+Experimental evaluation of cognitive substrates must focus on measurable structural and dynam-
+ical properties rather than on behavioral resemblance to human cognition.
+Metrics should describe:
+
+• persistence of patterns,
+• stability under perturbation,
+• coupling strength across regions,
+• and energetic flow distribution.
+
+Claims framed in psychological terms must be treated as interpretative, not intrinsic.
+
+5.7 Ethical and Institutional Clarity
+
+By maintaining a strict separation between intrinsic dynamics and external interpretation, QFC
+preserves ethical and institutional clarity.
+Non-agentic cognitive substrates do not possess rights, responsibilities, or moral standing.
+Responsibility remains entirely with human designers, operators, and institutions.
+This clarity prevents misattribution of agency or moral status.
+
+5.8 Position Within the QFC–BIO Series
+
+This chapter completes Cognitive Substrates Without Agency. It establishes a clear epistemic
+boundary between system behavior and observer interpretation.
+Subsequent work in the QFC–BIO series builds on this boundary when introducing metabolic
+computation and energetic governance.
+
+—
+Cognitive substrates do not interpret themselves. They evolve under constraint. Meaning,
+intention, and understanding arise only in the minds of observers. By distinguishing intrinsic
+dynamics from external interpretation, QFC enables rigorous study of cognition without agency,
+psychology, or anthropomorphism.
+
+353
